@@ -50,7 +50,7 @@ Rancangan antarmuka (21 layar) dibuat di Figma: [buka file Figma](https://www.fi
 |---|---|---|
 | Class diagram | [Class_Diagram.drawio](04_Class_Diagram/Class_Diagram.drawio) | [Lihat](https://viewer.diagrams.net/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Class_Diagram.drawio#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftomjey%2Fconsignment-shoes-diagram%2Fmain%2F04_Class_Diagram%2FClass_Diagram.drawio) |
 
-## Bab VI - ERD dan Database
+## Bab VI - ERD dan Spesifikasi Tabel
 
 | Diagram | Berkas | Buka |
 |---|---|---|
